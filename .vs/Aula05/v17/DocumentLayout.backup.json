@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|c:\\users\\user\\desktop\\cursodotnet\\coti.informatica\\aula05\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|c:\\users\\user\\desktop\\cursodotnet\\coti.informatica\\aula05\\repositories\\clienterepositoryjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|solutionrelative:repositories\\clienterepositoryjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|c:\\users\\user\\desktop\\cursodotnet\\coti.informatica\\aula05\\repositories\\clienterepositoryxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|solutionrelative:repositories\\clienterepositoryxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|c:\\users\\user\\desktop\\cursodotnet\\coti.informatica\\aula05\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|solutionrelative:controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|c:\\users\\user\\desktop\\cursodotnet\\coti.informatica\\aula05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40E6F9C9-CB5A-4C07-BC51-E412F7496E03}|Aula05.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-02-09T22:50:40.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienteRepositoryXml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\Repositories\\ClienteRepositoryXml.cs",
+              "RelativeDocumentMoniker": "Repositories\\ClienteRepositoryXml.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\Repositories\\ClienteRepositoryXml.cs",
+              "RelativeToolTip": "Repositories\\ClienteRepositoryXml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:54:55.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteRepositoryJson.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\Repositories\\ClienteRepositoryJson.cs",
+              "RelativeDocumentMoniker": "Repositories\\ClienteRepositoryJson.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\Repositories\\ClienteRepositoryJson.cs",
+              "RelativeToolTip": "Repositories\\ClienteRepositoryJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:54:37.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:45:24.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\CursoDotNet\\COTI.Informatica\\Aula05\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "Controllers\\ClienteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T21:28:16.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
